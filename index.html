@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morpion</title>
+    <link rel="stylesheet" href="./css/tic.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+    <div class="container">
+
+        <header>
+
+            <div class="tic">
+                <h1>Tic Tac Toe</h1>
+                <p>Affronte l' IA et gagne</p>
+                <div class="ligne"></div>
+            </div>
+
+              <div id="game" class="game-container">
+                 <div class="letour rond" id="tour">A votre tour</div>
+              </div>
+
+           
+
+        </header>
+
+    
+
+
+        
+        <main>
+
+        
+
+            <div class="tout">
+
+                
+                <div class="scoreboard">
+                    <div class="player" id="joueur">
+                        <div class="croix1"> X  </div>
+                        <div class="place">
+                            <span class="player-name">Joueur </span> 
+                            <span class="you-score">0</span>
+                        </div>
+                    </div>
+
+                    <div class="vs-separator">VS</div>
+
+                    <div class="player" id="aura">
+                         <div class="rond1"> 0</div>
+                         <div class="place">
+                            <span class="player-name">AURA AI</span>
+                            <span class="cpu-score">0</span>
+                        </div>
+                    </div>
+
+
+                </div>
+
+              
+
+            
+
+                <div class="grid">
+                    <div class="l1">
+                        <div class="case" id="0" onclick="jouerCase(this.id)"></div>
+                        <div class="case" id="1" onclick="jouerCase(this.id)"></div>
+                        <div class="case" id="2" onclick="jouerCase(this.id)"></div>
+                    </div>
+
+                    <div class="l1">
+                        <div class="case" id="3" onclick="jouerCase(this.id)"></div>
+                        <div class="case" id="4" onclick="jouerCase(this.id)"></div>
+                        <div class="case" id="5" onclick="jouerCase(this.id)"></div>
+                    </div>
+
+                    <div class="l1">
+                        <div class="case" id="6" onclick="jouerCase(this.id)"></div>
+                        <div class="case" id="7" onclick="jouerCase(this.id)"></div>
+                        <div class="case" id="8" onclick="jouerCase(this.id)"></div>
+                    </div>
+                </div>
+
+                <div class="right">
+                    <div class="winner">
+                        <div class="gagne">
+                            <div class="crown">
+                                <img src="./asset/images/ChatGPT Image 10 août 2026, 16_31_36.png" alt="">
+                            </div>
+                            <h2>Victoire !</h2>
+                            <span id="message"> </span>
+                        </div>
+
+                        <div class="pas" >
+
+                            <div >
+                                <button id="reset" class="pas1" onclick="resetGame()" > <span>⟳</span>Rejouer</button>
+                            </div>
+
+                            <div>
+                                <button id="reset" class="pas2" onclick="resetScore()" >Rejouer le score</button> 
+                            
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                 
+                </div>
+
+           </div>
+
+        </main>
+
+
+        
+
+    
+        
+    </div>
+
+    <!-- Le JavaScript fourni (à placer ici ou dans un fichier séparé) -->
+    <script src="tic.js" ></script>
+</body>
+</html>

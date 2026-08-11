@@ -214,17 +214,6 @@ p{
    filter: blur(10px);
 }
 
-
-
-
-
-
-
-
-
-
-
-
 .l1{
     display: flex;
     flex-direction: row;
@@ -387,8 +376,9 @@ p{
 }
 
 .pas1 span{
-    margin: 10px;
-    font-size: 15px;
+    /* margin: 10px;
+    font-size: 15px; */
+    display: none;
 }
 
 .pas .pas2{
